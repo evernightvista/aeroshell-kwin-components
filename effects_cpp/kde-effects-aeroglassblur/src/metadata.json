@@ -6,6 +6,12 @@
             }
         ],
         "Category": "AeroShell",
+        "Category[de]": "AeroShell",
+        "Category[fr]": "AeroShell",
+        "Category[ja]": "AeroShell",
+        "Category[ko]": "AeroShell",
+        "Category[zh_CN]": "AeroShell",
+        "Category[zh_TW]": "AeroShell",
         "Description": "Blurs the background behind windows in the style of Windows 7 and Vista. Conflicts with the original blur effect!",
         "Description[de]": "Verwischt den Hintergrund hinter Fenstern im Stil von Windows 7 und Vista. Kollidiert mit dem ursprünglichen Unschärfeeffekt!",
         "Description[fr]": "Floute l'arrière-plan des fenêtres dans le style de Windows 7 et Vista. Entre en conflit avec l'effet de flou d'origine !",

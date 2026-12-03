@@ -55,6 +55,12 @@
             }
         ],
         "Category": "AeroShell",
+        "Category[de]": "AeroShell",
+        "Category[fr]": "AeroShell",
+        "Category[ja]": "AeroShell",
+        "Category[ko]": "AeroShell",
+        "Category[zh_CN]": "AeroShell",
+        "Category[zh_TW]": "AeroShell",
         "Description": "Effect that adds the animations for window previews in task manager thumbnails",
         "Description[pl]": "Efekt który dodaje animacje dla podglądu okien w miniaturach paska zadań",
         "EnabledByDefault": true,

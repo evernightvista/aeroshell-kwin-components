@@ -53,6 +53,12 @@
             }
         ],
         "Category": "AeroShell",
+        "Category[de]": "AeroShell",
+        "Category[fr]": "AeroShell",
+        "Category[ja]": "AeroShell",
+        "Category[ko]": "AeroShell",
+        "Category[zh_CN]": "AeroShell",
+        "Category[zh_TW]": "AeroShell",
         "Description": "Darkens the entire screen when requesting root privileges",
         "Description[ar]": "يعتم كامل الشاشة عند طلب صلاحيات الجذر",
         "Description[be]": "Зацямненне ўсяго экрана пры запытванні правоў суперкарыстальніка",

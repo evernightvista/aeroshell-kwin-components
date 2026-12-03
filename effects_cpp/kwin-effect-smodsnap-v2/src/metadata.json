@@ -6,6 +6,12 @@
             }
         ],
         "Category": "AeroShell",
+        "Category[de]": "AeroShell",
+        "Category[fr]": "AeroShell",
+        "Category[ja]": "AeroShell",
+        "Category[ko]": "AeroShell",
+        "Category[zh_CN]": "AeroShell",
+        "Category[zh_TW]": "AeroShell",
         "Description": "Show an animation when a resizable window is dragged to a screen edge",
         "Description[de]": "Zeigt eine Animation, wenn ein Fenster mit veränderbarer Größe an einen Bildschirmrand gezogen wird",
         "Description[fr]": "Affiche une animation lorsqu'une fenêtre redimensionnable est déplacée vers un bord de l'écran",
@@ -19,14 +25,14 @@
         "EnabledByDefault": false,
         "License": "GPL",
         "Name": "SMOD Snap",
-        "Name[de]": "SMOD Snap",
-        "Name[fr]": "SMOD Snap",
-        "Name[ja]": "SMOD Snap",
-        "Name[ko]": "SMOD Snap",
+        "Name[de]": "SMOD Einrasten",
+        "Name[fr]": "SMOD Accrochage",
+        "Name[ja]": "SMOD スナップ",
+        "Name[ko]": "SMOD 스냅",
         "Name[pl]": "SMOD Snap",
         "Name[ru]": "SMOD Snap",
         "Name[sr@latin]": "SMOD Snap",
-        "Name[zh_CN]": "SMOD Snap",
-        "Name[zh_TW]": "SMOD Snap"
+        "Name[zh_CN]": "SMOD 贴靠",
+        "Name[zh_TW]": "SMOD 貼齊"
     }
 }

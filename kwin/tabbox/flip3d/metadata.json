@@ -3,6 +3,10 @@
     "KPlugin": {
         "Authors": [
             {
+                "Email": "13278297951@sina.cn",
+                "Name": "KairikiFedora"
+            },
+            {
                 "Email": "isma.af@gmail.com",
                 "Name": "Ismael Asensio",
                 "Name[ar]": "اسماعيل اسينسيو",
@@ -99,6 +103,12 @@
         "Icon": "preferences-system-windows-effect-flipswitch",
         "Id": "flip3d",
         "License": "GPL",
-        "Name": "Flip 3D"
+        "Name": "Flip 3D",
+        "Name[de]": "3D-Flip",
+        "Name[fr]": "Bascule 3D",
+        "Name[ja]": "3D フリップ",
+        "Name[ko]": "3D 플립",
+        "Name[zh_CN]": "3D 翻转",
+        "Name[zh_TW]": "3D 翻轉"
     }
 }
