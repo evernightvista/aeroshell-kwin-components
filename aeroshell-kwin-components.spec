@@ -1,9 +1,9 @@
 %define KF6_MIN_VERSION 6.7.0
-%define KWIN_VERSION 6.8.3
+%define KWIN_VERSION 6.8.4
 
 Name:           aeroshell-kwin-components
 Version:        45.0.1
-Release:        5%{?dist}
+Release:        7%{?dist}
 Summary:        AeroShell KWin components for KDE Plasma
 
 License:        AGPL-3.0-only
@@ -97,6 +97,14 @@ Development files for %{name}.
 %{_datadir}/aeroshell/
 
 %changelog
+* Thu Dec 03 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-7
+- Add Flip 3D
+- Update Metadata
+
+* Thu Dec 03 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-6
+- Evernight Vista 45.0 RTM Freeze update
+- Support Plasma 6.8.4
+
 * Mon Nov 16 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-5
 - Supports adjusting color intensity and transparency under KDE Plasma accent colors
 - Adjust some UI
