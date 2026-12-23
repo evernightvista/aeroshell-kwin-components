@@ -3,7 +3,7 @@
 
 Name:           aeroshell-kwin-components
 Version:        45.0.1
-Release:        7%{?dist}
+Release:        8%{?dist}
 Summary:        AeroShell KWin components for KDE Plasma
 
 License:        AGPL-3.0-only
@@ -97,6 +97,9 @@ Development files for %{name}.
 %{_datadir}/aeroshell/
 
 %changelog
+* Wed Dec 23 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-8
+- Update Aero Squash
+
 * Thu Dec 03 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-7
 - Add Flip 3D
 - Update Metadata
