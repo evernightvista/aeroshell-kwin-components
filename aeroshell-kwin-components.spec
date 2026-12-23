@@ -89,16 +89,19 @@ Development files for %{name}.
 %{_bindir}/aeroshell_update_default_rules
 %{_qt6_plugindir}/kwin/effects/plugins/aeroglassblur.so
 %{_qt6_plugindir}/kwin/effects/plugins/aeroglide.so
+%{_qt6_plugindir}/kwin/effects/plugins/aerosquash.so
 %{_qt6_plugindir}/kwin/effects/plugins/libkwin_effect_smodsnap.so
 %{_qt6_plugindir}/kwin/effects/configs/kwin_aeroglassblur_config.so
 %{_qt6_plugindir}/kwin/effects/configs/kwin_aeroglide_config.so
+%{_qt6_plugindir}/kwin/effects/configs/kwin_aerosquash_config.so
 %{_datadir}/kwin/
 %{_datadir}/smod/
 %{_datadir}/aeroshell/
 
 %changelog
 * Wed Dec 23 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-8
-- Update Aero Squash
+- Merge upstream MR 13: replace Squash Aero JavaScript effect with Aero Squash C++ effect
+- Update and complete all existing translations
 
 * Thu Dec 03 2026 KairikiFedora <13278297951@sina.cn> - 45.0.1-7
 - Add Flip 3D

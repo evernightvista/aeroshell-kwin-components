@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: aeroshell-kwin-components\n"
 "Report-Msgid-Bugs-To: https://gitgud.io/aeroshell/aeroshell-kwin-"
 "components/-/issues\n"
-"POT-Creation-Date: 2026-10-04 14:37+0000\n"
-"PO-Revision-Date: 2026-03-25 14:46+0300\n"
+"POT-Creation-Date: 2026-12-23 23:16+0800\n"
+"PO-Revision-Date: 2026-12-23 23:19+0800\n"
 "Last-Translator:  Ivan Mitenkov <m1t3nk0v@internet.ru>\n"
 "Language-Team: Russian <>\n"
 "Language: ru\n"
@@ -19,21 +19,16 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: kwin/tabbox/thumbnail_aero/contents/ui/main.qml:110
-#, kde-format
-msgid "Desktop"
-msgstr "Рабочий стол"
-
 #: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.cpp:121
 #, kde-format
 msgid "Change the color of your window borders, Start menu, and taskbar"
 msgstr "Изменить цвет границ окон, меню \"Пуск\" и панели задач"
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:218
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:218
 #. i18n: ectx: property (text), widget (QLabel, color_name_label)
 #: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.cpp:346
-#: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.cpp:375 rc.cpp:132
-#, kde-format
+#: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.cpp:375 rc.cpp:7
+#, no-c-format, kde-format
 msgid "Current color: %1"
 msgstr "Текущий цвет: %1"
 
@@ -47,321 +42,16 @@ msgstr "Скрыть настройку цветов"
 msgid "Show color mixer"
 msgstr "Показать настройку цветов"
 
-#. i18n: file: ./kwin/effects/loginaero/contents/ui/config.ui:17
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_FadeToBlack)
-#: rc.cpp:3
-#, kde-format
-msgid "Fade to black (fullscreen splash screens only)"
-msgstr "Затемнение (только полноэкранные заставки)"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:27
-#. i18n: ectx: attribute (title), widget (QWidget, blurWidget)
-#: rc.cpp:6
-#, kde-format
-msgctxt "Appearance tab in the blur KCM"
-msgid "Appearance"
-msgstr "Внешний вид"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:33
-#. i18n: ectx: property (text), widget (QLabel, labelConstantBlurDescription)
-#: rc.cpp:9
-#, kde-format
-msgid "Blur strength:"
-msgstr "Сила размытия:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:58
-#. i18n: ectx: property (text), widget (QLabel, labelConstantBlurLight)
-#: rc.cpp:12
-#, kde-format
-msgctxt "Low blur strength"
-msgid "Light"
-msgstr "Лёгкое"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:90
-#. i18n: ectx: property (text), widget (QLabel, labelConstantBlurStrong)
-#: rc.cpp:15
-#, kde-format
-msgctxt "High blur strength"
-msgid "Strong"
-msgstr "Сильное"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:161
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableTransparency)
-#: rc.cpp:18
-#, kde-format
-msgid "Enable Transparency"
-msgstr "Включить прозрачность"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:174
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: rc.cpp:21
-#, kde-format
-msgid "Reflection texture:"
-msgstr "Текстура отражения:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:190
-#. i18n: ectx: property (toolTip), widget (QPushButton, browse_pushButton)
-#: rc.cpp:24
-#, kde-format
-msgid "Browse..."
-msgstr "Обзор..."
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:203
-#. i18n: ectx: property (toolTip), widget (QPushButton, clear_pushButton)
-#: rc.cpp:27
-#, kde-format
-msgctxt "Reset the reflection texture"
-msgid "Clear"
-msgstr "Очистить"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:218
-#. i18n: ectx: property (text), widget (QLabel, label_2)
-#: rc.cpp:30
-#, kde-format
-msgid "Reflection intensity:"
-msgstr "Интенсивность отражения:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:256
-#. i18n: ectx: property (text), widget (QLabel, reflectionLabel)
-#: rc.cpp:33
-#, kde-format
-msgid "100%"
-msgstr "100%"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:272
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_FollowPlasmaAccentColor)
-#: rc.cpp:36
-#, kde-format
-msgid "Follow KDE Plasma accent color"
-msgstr "Следовать цвету акцента KDE Plasma"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:0
-#. i18n: ectx: property (text), widget (QPushButton, showAccentColor_button)
-#: rc.cpp:39
-#, kde-format
-msgid "Change accent color"
-msgstr "Изменить цвет выделения"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:292
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TranslateTexture)
-#: rc.cpp:42
-#, kde-format
-msgid "Move the reflection texture along with the window"
-msgstr "Перемещать текстуру отражения вместе с окном"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:302
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_BasicColorization)
-#: rc.cpp:45
-#, kde-format
-msgid "Enable basic colorization"
-msgstr "Включить базовую раскраску"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:309
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_MaximizeColorization)
-#: rc.cpp:48
-#, kde-format
-msgid "Enable opaque colorization for maximized windows"
-msgstr "Включить непрозрачную раскраску для распахнутых окон"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:316
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableCornerGlow)
-#: rc.cpp:51
-#, kde-format
-msgid "Display corner glow textures"
-msgstr "Отображать текстуры свечения углов"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:337
-#. i18n: ectx: attribute (title), widget (QWidget, forceBlurWidget)
-#: rc.cpp:54
-#, kde-format
-msgctxt "Overrides tab in the blur KCM"
-msgid "Overrides"
-msgstr "Переопределения"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:346
-#. i18n: ectx: property (text), widget (QLabel, classLabel)
-#: rc.cpp:57
-#, kde-format
-msgid "Classes of windows to force blur:"
-msgstr "Классы окон для принудительного размытия:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:353
-#. i18n: ectx: property (text), widget (QLabel, label_3)
-#: rc.cpp:60
-#, kde-format
-msgid "Classes of Firefox windows to apply custom blur:"
-msgstr "Классы окон Firefox для настраиваемого размытия:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:360
-#. i18n: ectx: property (text), widget (QLabel, label_noblur)
-#: rc.cpp:63
-#, kde-format
-msgid "Classes of windows to not apply blur (regex):"
-msgstr "Классы окон, которые не нужно размывать (рег. выр.):"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:367
-#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_WindowClasses)
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:367
-#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_BlurFirefox)
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:367
-#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_NoBlurWindowClasses)
-#: rc.cpp:66 rc.cpp:69 rc.cpp:72
-#, kde-format
-msgid "One window class per line."
-msgstr "Один класс окна на строку."
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:393
-#. i18n: ectx: property (text), widget (QRadioButton, kcfg_BlurMatching)
-#: rc.cpp:75
-#, kde-format
-msgid "Apply force blur list"
-msgstr "Применить список принудительного размытия"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:402
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_BlurMenus)
-#: rc.cpp:78
-#, kde-format
-msgid "Blur menus"
-msgstr "Размывать меню"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:409
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_BlurDocks)
-#: rc.cpp:81
-#, kde-format
-msgctxt "Blur windows that have a 'dock' type"
-msgid "Blur docks"
-msgstr "Размывать док-панели"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:416
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_OpaqueKrunner)
-#: rc.cpp:84
-#, kde-format
-msgid "Make KRunner opaque"
-msgstr "Отключить прозрачность окон KRunner"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:423
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_OpaqueOSD)
-#: rc.cpp:87
-#, kde-format
-msgctxt "Toggle opaqueness for OSDs"
-msgid "Make on screen displays opaque"
-msgstr "Отключить прозрачность экранных дисплеев"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:430
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_PaintAsTranslucent)
-#: rc.cpp:90
-#, kde-format
-msgid ""
-"Paint windows as non-opaque (fixes artifacts for some transparent windows)"
-msgstr ""
-"Отображать окна как непрозрачные (исправляет артефакты для некоторых "
-"прозрачных окон)"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:437
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_FirefoxHollowRegion)
-#: rc.cpp:93
-#, kde-format
-msgid ""
-"Don't render blur on the inside of Firefox windows (disabling this reduces "
-"performance)"
-msgstr ""
-"Не отображать размытие внутри окон Firefox (отключение этого параметра "
-"снижает производительность)"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:457
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rc.cpp:96
-#, kde-format
-msgid "Firefox blur corner radius (radius gets DPI scaled by the effect)"
-msgstr "Радиус углов размытия окна Firefox (адаптируется к масштабу экрана)"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:476
-#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_FirefoxBlurTopMargin)
-#: rc.cpp:99
-#, kde-format
-msgctxt "Pixel unit suffix"
-msgid "px"
-msgstr "пт"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:489
-#. i18n: ectx: property (text), widget (QLabel, label_5)
-#: rc.cpp:102
-#, kde-format
-msgid "Firefox blur top margin"
-msgstr "Верхний край размытия окна Firefox"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:506
-#. i18n: ectx: property (text), widget (QLabel, label_19)
-#: rc.cpp:105
-#, kde-format
-msgid "Intensity:"
-msgstr "Интенсивность:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:513
-#. i18n: ectx: property (text), widget (QLabel, label_18)
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:495
-#. i18n: ectx: property (text), widget (QLabel, label_2)
-#: rc.cpp:108 rc.cpp:150
-#, kde-format
-msgid "Hue:"
-msgstr "Оттенок:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:520
-#. i18n: ectx: property (text), widget (QLabel, label_17)
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:650
-#. i18n: ectx: property (text), widget (QLabel, label_3)
-#: rc.cpp:111 rc.cpp:153
-#, kde-format
-msgid "Saturation:"
-msgstr "Насыщенность:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:527
-#. i18n: ectx: property (text), widget (QLabel, label_16)
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:464
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rc.cpp:114 rc.cpp:147
-#, kde-format
-msgid "Brightness:"
-msgstr "Яркость:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:534
-#. i18n: ectx: property (text), widget (QLabel, label_15)
-#: rc.cpp:117
-#, kde-format
-msgid "Red:"
-msgstr "Красный:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:541
-#. i18n: ectx: property (text), widget (QLabel, label_14)
-#: rc.cpp:120
-#, kde-format
-msgid "Green:"
-msgstr "Зелёный:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:548
-#. i18n: ectx: property (text), widget (QLabel, label_13)
-#: rc.cpp:123
-#, kde-format
-msgid "Blue:"
-msgstr "Синий:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:555
-#. i18n: ectx: property (text), widget (QLabel, label_12)
-#: rc.cpp:126
-#, kde-format
-msgid "Color Balance:"
-msgstr "Цветовой баланс:"
-
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:154
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:154
 #. i18n: ectx: property (text), widget (QLabel, colorPaletteLabel)
-#: rc.cpp:129
+#: rc.cpp:3
 #, kde-format
 msgid "Color Palette:"
 msgstr "Цветовая палитра:"
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:243
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:244
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_EnableTransparency)
-#: rc.cpp:135
+#: rc.cpp:10
 #, kde-format
 msgid ""
 "Enables/disables the transparency of the entire theme. \n"
@@ -370,159 +60,576 @@ msgstr ""
 "Включает/отключает прозрачность всей темы. \n"
 "ПРИМЕЧАНИЕ: Этот параметр НЕ влияет на параметры композитинга."
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:247
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:247
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableTransparency)
-#: rc.cpp:138
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:269
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableTransparency)
+#: rc.cpp:14 rc.cpp:75
 #, kde-format
 msgid "Enable transparency"
 msgstr "Включить прозрачность"
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:284
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:284
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: rc.cpp:141
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:294
+#. i18n: ectx: property (text), widget (QLabel, colorIntensityTextLabel)
+#: rc.cpp:17 rc.cpp:78
 #, kde-format
 msgid "Color intensity:"
 msgstr "Интенсивность цвета:"
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:0
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:369
 #. i18n: ectx: property (text), widget (QLabel, colorMixerLabel)
-#: rc.cpp:144
+#: rc.cpp:20
 #, kde-format
 msgctxt "Don't change the HTML markup, just the human-readable text"
 msgid "<a href=\"no\" style=\"color: #0066D4\">Show color mixer</a>"
 msgstr "<a href=\"no\" style=\"color: #0066D4\">Показать настройку цветов</a>"
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:744
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:464
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:574
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#: rc.cpp:23 rc.cpp:153
+#, kde-format
+msgid "Brightness:"
+msgstr "Яркость:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:495
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:560
+#. i18n: ectx: property (text), widget (QLabel, label_18)
+#: rc.cpp:26 rc.cpp:147
+#, kde-format
+msgid "Hue:"
+msgstr "Оттенок:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:650
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:567
+#. i18n: ectx: property (text), widget (QLabel, label_17)
+#: rc.cpp:29 rc.cpp:150
+#, kde-format
+msgid "Saturation:"
+msgstr "Насыщенность:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:744
 #. i18n: ectx: property (text), widget (QPushButton, apply_Button)
-#: rc.cpp:156
+#: rc.cpp:32
 #, kde-format
 msgid "Apply"
 msgstr "Применить"
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:769
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:769
 #. i18n: ectx: property (text), widget (QPushButton, saveChanges_Button)
-#: rc.cpp:159
+#: rc.cpp:35
 #, kde-format
 msgid "Save Changes"
 msgstr "Сохранить изменения"
 
-#. i18n: file: ./effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:794
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/mainwindow.ui:794
 #. i18n: ectx: property (text), widget (QPushButton, cancel_Button)
-#: rc.cpp:162
+#: rc.cpp:38
 #, kde-format
 msgid "Cancel"
 msgstr "Отмена"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide.kcfg:13
-#. i18n: ectx: label, entry (AccurateTilt), group (Effect-glide)
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:27
+#. i18n: ectx: attribute (title), widget (QWidget, blurWidget)
+#: rc.cpp:41
+#, kde-format
+msgctxt "Appearance tab in the blur KCM"
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:33
+#. i18n: ectx: property (text), widget (QLabel, labelConstantBlurDescription)
+#: rc.cpp:44
+#, kde-format
+msgid "Blur strength:"
+msgstr "Сила размытия:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:58
+#. i18n: ectx: property (text), widget (QLabel, labelConstantBlurLight)
+#: rc.cpp:47
+#, kde-format
+msgctxt "Low blur strength"
+msgid "Light"
+msgstr "Лёгкое"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:90
+#. i18n: ectx: property (text), widget (QLabel, labelConstantBlurStrong)
+#: rc.cpp:50
+#, kde-format
+msgctxt "High blur strength"
+msgid "Strong"
+msgstr "Сильное"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:151
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: rc.cpp:53
+#, kde-format
+msgid "Reflection texture:"
+msgstr "Текстура отражения:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:167
+#. i18n: ectx: property (toolTip), widget (QPushButton, browse_pushButton)
+#: rc.cpp:56
+#, kde-format
+msgid "Browse..."
+msgstr "Обзор..."
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:180
+#. i18n: ectx: property (toolTip), widget (QPushButton, clear_pushButton)
+#: rc.cpp:59
+#, kde-format
+msgctxt "Reset the reflection texture"
+msgid "Clear"
+msgstr "Очистить"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:195
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: rc.cpp:62
+#, kde-format
+msgid "Reflection intensity:"
+msgstr "Интенсивность отражения:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:233
+#. i18n: ectx: property (text), widget (QLabel, reflectionLabel)
+#: rc.cpp:66
+#, no-c-format, kde-format
+msgid "100%"
+msgstr "100%"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:249
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_FollowPlasmaAccentColor)
+#: rc.cpp:69
+#, kde-format
+msgid "Follow KDE Plasma accent color"
+msgstr "Следовать цвету акцента KDE Plasma"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:262
+#. i18n: ectx: property (text), widget (QPushButton, showAccentColor_button)
+#: rc.cpp:72
+#, kde-format
+msgid "Change accent color"
+msgstr "Изменить цвет выделения"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:339
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TranslateTexture)
+#: rc.cpp:81
+#, kde-format
+msgid "Move the reflection texture along with the window"
+msgstr "Перемещать текстуру отражения вместе с окном"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:349
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_BasicColorization)
+#: rc.cpp:84
+#, kde-format
+msgid "Enable basic colorization"
+msgstr "Включить базовую раскраску"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:356
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_MaximizeColorization)
+#: rc.cpp:87
+#, kde-format
+msgid "Enable opaque colorization for maximized windows"
+msgstr "Включить непрозрачную раскраску для распахнутых окон"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:363
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableCornerGlow)
+#: rc.cpp:90
+#, kde-format
+msgid "Display corner glow textures"
+msgstr "Отображать текстуры свечения углов"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:384
+#. i18n: ectx: attribute (title), widget (QWidget, forceBlurWidget)
+#: rc.cpp:93
+#, kde-format
+msgctxt "Overrides tab in the blur KCM"
+msgid "Overrides"
+msgstr "Переопределения"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:393
+#. i18n: ectx: property (text), widget (QLabel, classLabel)
+#: rc.cpp:96
+#, kde-format
+msgid "Classes of windows to force blur:"
+msgstr "Классы окон для принудительного размытия:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:400
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: rc.cpp:99
+#, kde-format
+msgid "Classes of Firefox windows to apply custom blur:"
+msgstr "Классы окон Firefox для настраиваемого размытия:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:407
+#. i18n: ectx: property (text), widget (QLabel, label_noblur)
+#: rc.cpp:102
+#, kde-format
+msgid "Classes of windows to not apply blur (regex):"
+msgstr "Классы окон, которые не нужно размывать (рег. выр.):"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:414
+#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_WindowClasses)
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:421
+#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_BlurFirefox)
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:428
+#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_NoBlurWindowClasses)
+#: rc.cpp:105 rc.cpp:108 rc.cpp:111
+#, kde-format
+msgid "One window class per line."
+msgstr "Один класс окна на строку."
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:440
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_BlurMatching)
+#: rc.cpp:114
+#, kde-format
+msgid "Apply force blur list"
+msgstr "Применить список принудительного размытия"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:449
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_BlurMenus)
+#: rc.cpp:117
+#, kde-format
+msgid "Blur menus"
+msgstr "Размывать меню"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:456
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_BlurDocks)
+#: rc.cpp:120
+#, kde-format
+msgctxt "Blur windows that have a 'dock' type"
+msgid "Blur docks"
+msgstr "Размывать док-панели"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:463
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_OpaqueKrunner)
+#: rc.cpp:123
+#, kde-format
+msgid "Make KRunner opaque"
+msgstr "Отключить прозрачность окон KRunner"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:470
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_OpaqueOSD)
+#: rc.cpp:126
+#, kde-format
+msgctxt "Toggle opaqueness for OSDs"
+msgid "Make on screen displays opaque"
+msgstr "Отключить прозрачность экранных дисплеев"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:477
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_PaintAsTranslucent)
+#: rc.cpp:129
+#, kde-format
+msgid ""
+"Paint windows as non-opaque (fixes artifacts for some transparent windows)"
+msgstr ""
+"Отображать окна как непрозрачные (исправляет артефакты для некоторых "
+"прозрачных окон)"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:484
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_FirefoxHollowRegion)
+#: rc.cpp:132
+#, kde-format
+msgid ""
+"Don't render blur on the inside of Firefox windows (disabling this reduces "
+"performance)"
+msgstr ""
+"Не отображать размытие внутри окон Firefox (отключение этого параметра "
+"снижает производительность)"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:504
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: rc.cpp:135
+#, kde-format
+msgid "Firefox blur corner radius (radius gets DPI scaled by the effect)"
+msgstr "Радиус углов размытия окна Firefox (адаптируется к масштабу экрана)"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:523
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_FirefoxBlurTopMargin)
+#: rc.cpp:138
+#, kde-format
+msgctxt "Pixel unit suffix"
+msgid "px"
+msgstr "пт"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:536
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: rc.cpp:141
+#, kde-format
+msgid "Firefox blur top margin"
+msgstr "Верхний край размытия окна Firefox"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:553
+#. i18n: ectx: property (text), widget (QLabel, label_19)
+#: rc.cpp:144
+#, kde-format
+msgid "Intensity:"
+msgstr "Интенсивность:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:581
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#: rc.cpp:156
+#, kde-format
+msgid "Red:"
+msgstr "Красный:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:588
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#: rc.cpp:159
+#, kde-format
+msgid "Green:"
+msgstr "Зелёный:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:595
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#: rc.cpp:162
+#, kde-format
+msgid "Blue:"
+msgstr "Синий:"
+
+#. i18n: file: effects_cpp/kde-effects-aeroglassblur/src/kcm/blur_config.ui:602
+#. i18n: ectx: property (text), widget (QLabel, label_12)
 #: rc.cpp:165
+#, kde-format
+msgid "Color Balance:"
+msgstr "Цветовой баланс:"
+
+#. i18n: file: effects_cpp/aeroglide/src/glide.kcfg:13
+#. i18n: ectx: label, entry (AccurateTilt), group (Effect-glide)
+#: rc.cpp:168
 #, kde-format
 msgid "Enables a more accurate tilt effect at a very minor performance cost."
 msgstr ""
 "Включает более точный эффект наклона при незначительном снижении "
 "производительности."
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:19
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:19
 #. i18n: ectx: property (text), widget (QLabel, label_Duration)
-#: rc.cpp:168
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:19
+#. i18n: ectx: property (text), widget (QLabel, label_Duration)
+#: rc.cpp:171 rc.cpp:249
 #, kde-format
 msgid "Duration:"
 msgstr "Продолжительность:"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:32
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:32
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_Duration)
-#: rc.cpp:171
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:32
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_Duration)
+#: rc.cpp:174 rc.cpp:252
 #, kde-format
 msgid "Default"
 msgstr "Стандартная"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:35
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:35
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Duration)
-#: rc.cpp:174
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:35
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Duration)
+#: rc.cpp:177 rc.cpp:255
 #, kde-format
 msgid " milliseconds"
 msgstr " миллисекунд"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:50
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:50
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AccurateTilt)
-#: rc.cpp:177
+#: rc.cpp:180
 #, kde-format
 msgid "Enable a more accurate tilt effect."
 msgstr "Включить более точный эффект наклона."
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:60
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:60
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_InAnimation)
-#: rc.cpp:180
+#: rc.cpp:183
 #, kde-format
 msgid "Window Open Animation"
 msgstr "Анимация открытия окна"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:66
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:66
 #. i18n: ectx: property (text), widget (QLabel, label_InRotationEdge)
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:66
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:164
 #. i18n: ectx: property (text), widget (QLabel, label_OutRotationEdge)
-#: rc.cpp:183 rc.cpp:207
+#: rc.cpp:186 rc.cpp:210
 #, kde-format
 msgid "Rotation edge:"
 msgstr "Край вращения:"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:80
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:80
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_InRotationEdge)
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:80
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:178
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OutRotationEdge)
-#: rc.cpp:186 rc.cpp:210
+#: rc.cpp:189 rc.cpp:213
 #, kde-format
 msgid "Top"
 msgstr "Верхний"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:85
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:85
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_InRotationEdge)
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:85
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:183
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OutRotationEdge)
-#: rc.cpp:189 rc.cpp:213
+#: rc.cpp:192 rc.cpp:216
 #, kde-format
 msgid "Right"
 msgstr "Правый"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:90
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:90
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_InRotationEdge)
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:90
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:188
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OutRotationEdge)
-#: rc.cpp:192 rc.cpp:216
+#: rc.cpp:195 rc.cpp:219
 #, kde-format
 msgid "Bottom"
 msgstr "Нижний"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:95
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:95
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_InRotationEdge)
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:95
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:193
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_OutRotationEdge)
-#: rc.cpp:195 rc.cpp:219
+#: rc.cpp:198 rc.cpp:222
 #, kde-format
 msgid "Left"
 msgstr "Левый"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:103
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:103
 #. i18n: ectx: property (text), widget (QLabel, label_InRotationAngle)
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:103
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:201
 #. i18n: ectx: property (text), widget (QLabel, label_OutRotationAngle)
-#: rc.cpp:198 rc.cpp:222
+#: rc.cpp:201 rc.cpp:225
 #, kde-format
 msgid "Rotation angle:"
 msgstr "Угол вращения:"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:129
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:129
 #. i18n: ectx: property (text), widget (QLabel, label_InDistance)
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:129
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:208
 #. i18n: ectx: property (text), widget (QLabel, label_OutDistance)
-#: rc.cpp:201 rc.cpp:225
+#: rc.cpp:204 rc.cpp:228
 #, kde-format
 msgid "Distance:"
 msgstr "Расстояние:"
 
-#. i18n: file: ./effects_cpp/aeroglide/src/glide_config.ui:158
+#. i18n: file: effects_cpp/aeroglide/src/glide_config.ui:158
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_OutAnimation)
-#: rc.cpp:204
+#: rc.cpp:207
 #, kde-format
 msgid "Window Close Animation"
 msgstr "Анимация закрытия окна"
+
+#. i18n: file: effects_cpp/aerosquash/src/squash.kcfg:13
+#. i18n: ectx: label, entry (ScaleShrink), group (Effect-aerosquash)
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:56
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ScaleShrink)
+#: rc.cpp:231 rc.cpp:261
+#, kde-format
+msgid "Compensate for the shrink of the perspective, similar to Windows 7."
+msgstr "Компенсировать уменьшение перспективы, как в Windows 7."
+
+#. i18n: file: effects_cpp/aerosquash/src/squash.kcfg:17
+#. i18n: ectx: label, entry (Yaw), group (Effect-aerosquash)
+#: rc.cpp:234
+#, kde-format
+msgid ""
+"Horizontal rotation of the window while it is being squashed in degrees. Set "
+"to 0 to disable it."
+msgstr "Горизонтальный поворот окна при сжатии в градусах. Установите 0, чтобы отключить."
+
+#. i18n: file: effects_cpp/aerosquash/src/squash.kcfg:23
+#. i18n: ectx: label, entry (Pitch), group (Effect-aerosquash)
+#: rc.cpp:237
+#, kde-format
+msgid ""
+"Vertical rotation of the window while it is being squashed in degrees. Set "
+"to 0 to disable it."
+msgstr "Вертикальный поворот окна при сжатии в градусах. Установите 0, чтобы отключить."
+
+#. i18n: file: effects_cpp/aerosquash/src/squash.kcfg:29
+#. i18n: ectx: label, entry (Roll), group (Effect-aerosquash)
+#: rc.cpp:240
+#, kde-format
+msgid ""
+"Twist of the window while it is being squashed in degrees. Set to 0 to "
+"disable it."
+msgstr "Скручивание окна при сжатии в градусах. Установите 0, чтобы отключить."
+
+#. i18n: file: effects_cpp/aerosquash/src/squash.kcfg:35
+#. i18n: ectx: label, entry (MinimizeScale), group (Effect-aerosquash)
+#: rc.cpp:243
+#, kde-format
+msgid "How much of the taskbar button the window shrinks down to."
+msgstr "Определяет, до какой части размера кнопки панели задач уменьшается окно."
+
+#. i18n: file: effects_cpp/aerosquash/src/squash.kcfg:41
+#. i18n: ectx: label, entry (MinimizeOpacity), group (Effect-aerosquash)
+#: rc.cpp:246
+#, kde-format
+msgid "Opacity of the window while it is being squashed."
+msgstr "Непрозрачность окна при сжатии."
+
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:50
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_Transforms)
+#: rc.cpp:258
+#, kde-format
+msgid "Transforms"
+msgstr "Преобразования"
+
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:66
+#. i18n: ectx: property (text), widget (QLabel, label_Yaw)
+#: rc.cpp:264
+#, kde-format
+msgid "Horizontal rotation while squashed:"
+msgstr "Горизонтальный поворот при сжатии:"
+
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:79
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, kcfg_Yaw)
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:111
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, kcfg_Pitch)
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:143
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, kcfg_Roll)
+#: rc.cpp:267 rc.cpp:273 rc.cpp:279
+#, kde-format
+msgid "°"
+msgstr "°"
+
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:98
+#. i18n: ectx: property (text), widget (QLabel, label_Pitch)
+#: rc.cpp:270
+#, kde-format
+msgid "Vertical rotation while squashed:"
+msgstr "Вертикальный поворот при сжатии:"
+
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:130
+#. i18n: ectx: property (text), widget (QLabel, label_Roll)
+#: rc.cpp:276
+#, kde-format
+msgid "Twist while squashed:"
+msgstr "Скручивание при сжатии:"
+
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:162
+#. i18n: ectx: property (text), widget (QLabel, label_MinimizeScale)
+#: rc.cpp:282
+#, kde-format
+msgid "Shrinks down to:"
+msgstr "Уменьшение до:"
+
+#. i18n: file: effects_cpp/aerosquash/src/squash_config.ui:191
+#. i18n: ectx: property (text), widget (QLabel, label_MinimizeOpacity)
+#: rc.cpp:285
+#, kde-format
+msgid "Opacity while squashed:"
+msgstr "Непрозрачность при сжатии:"
+
+#: kwin/tabbox/thumbnail_aero/contents/ui/main.qml:110
+#, kde-format
+msgid "Desktop"
+msgstr "Рабочий стол"
+
+#, kde-format
+#~ msgid "Fade to black (fullscreen splash screens only)"
+#~ msgstr "Затемнение (только полноэкранные заставки)"
+
+#, kde-format
+#~ msgid "Enable Transparency"
+#~ msgstr "Включить прозрачность"
